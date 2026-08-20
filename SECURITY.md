@@ -12,11 +12,12 @@ your first message. If sensitive evidence is needed, we will arrange a restricte
 
 Please give us a reasonable opportunity to fix the issue before disclosing it publicly.
 
-## Which company this reaches
+## Which company the report concerns
 
-This address reaches Kilo (Chirp USA, LLC d/b/a Kilo), which operates the platform and its services.
-Reports about Kilo hardware, distributed by Kilo IoT GmbH trading as Kilo Electronics, go to the same
-address and are routed to the right company. The two are separate companies sharing one intake point.
+Identify the affected repository or product in the subject. Software-platform reports concern
+**CHIRP USA LLC**, which operates the Kilo/Fullchirp platform. Hardware distribution and store reports
+concern the separate **Kilo IoT GmbH**, also referred to as Kilo Electronics. Kilo IoT GmbH is not the
+platform operator.
 
 ## What this policy does not promise
 
